@@ -1,0 +1,20 @@
+# Build artifacts
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.pyc
+.Python
+.venv/
+venv/
+
+# ROS2 specific
+.ros/
+.vscode/ # VSCode 설정은 개인마다 다를 수 있으므로 제외
+.DS_Store # macOS specific
+
+# Downloaded models
+*.pt # PyTorch 모델 파일 (yolov8n.pt 등)
+
